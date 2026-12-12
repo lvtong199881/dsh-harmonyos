@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "鸿蒙开发",
+    "description": "为 DeepSeek Harness 增加 HarmonyOS / ArkTS 开发能力：6 个华为官方 DevEco CodeGenie skill、官方知识库文档检索，以及检测到 DevEco Studio / 命令行工具时才出现的构建、规范检查、设备工具。按官方「定位先行」方法工作，不做 Android/Gradle 式的想当然。",
+    "detail": "docs/DETAIL.md"
+  }
+}

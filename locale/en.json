@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "HarmonyOS development",
+    "description": "Adds HarmonyOS / ArkTS development to DeepSeek Harness: six official DevEco CodeGenie skills, official knowledge-base document search, and build, lint, and device tools that appear only when DevEco Studio or its Command Line Tools are installed. Works the official 'locate first' way instead of guessing Android or Gradle habits.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,4 @@
+- insert:
+    - id: harmonyos
+      name: dsh-harmonyos
+      config: {}
