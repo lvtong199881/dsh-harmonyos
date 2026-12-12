@@ -22,7 +22,7 @@
 
 1. **本地目录**（内部分享最快）：插件页 → **Add plugin** → 选择本目录。
 2. **压缩包**：`npm pack` 生成 `.tgz` 发给对方，用本地插件入口安装。
-3. **npm**：`npm install -g @your-scope/dsh-harmonyos`，插件页填包名安装。
+3. **npm**：`npm install -g @lvtong/dsh-harmonyos`，插件页填包名安装。
 
 装完**重启 DeepSeek Harness**（或新开会话）生效。
 

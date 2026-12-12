@@ -22,7 +22,7 @@ Install it and the agent gains Huawei's own ArkTS working method, the official d
 
 1. **Local directory** (fastest for internal sharing): **Plugins → Add plugin** → select this directory.
 2. **Tarball**: `npm pack`, send the `.tgz`, install it as a local plugin.
-3. **npm**: `npm install -g @your-scope/dsh-harmonyos`, then install by package name.
+3. **npm**: `npm install -g @lvtong/dsh-harmonyos`, then install by package name.
 
 Restart DeepSeek Harness (or open a new session) afterwards.
 
