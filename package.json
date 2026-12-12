@@ -1,5 +1,5 @@
 {
-  "name": "dsh-harmonyos",
+  "name": "@lvtong199881/dsh-harmonyos",
   "version": "0.2.0",
   "description": "HarmonyOS / ArkTS development for DeepSeek Harness: six official DevEco CodeGenie skills, official knowledge-base documentation search, and DevEco CLI tooling (build / lint / devices) that appears only when DevEco Studio or the Command Line Tools are installed.",
   "type": "module",
@@ -48,6 +48,17 @@
     "deveco",
     "openharmony"
   ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lvtong199881/dsh-harmonyos.git"
+  },
+  "homepage": "https://github.com/lvtong199881/dsh-harmonyos#readme",
+  "bugs": {
+    "url": "https://github.com/lvtong199881/dsh-harmonyos/issues"
+  },
   "license": "MIT",
   "os": [
     "darwin",
